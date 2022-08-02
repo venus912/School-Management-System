@@ -104,7 +104,7 @@
                     <div class="form-group">
                         <h5>Kelas <span class="text-danger">*</span></h5>
                         <div class="controls">
-                            <select name="class_id[]" required="" class="form-control">
+                            <select name="class_id[]" required="" class="form-control" style="width: 386px;">
                                 <option value="" selected="" disabled="">Pilih Kelas</option>
                                 @foreach($classes as $class)
                                 <option value="{{ $class->id }}">{{ $class->name }}</option>
@@ -117,17 +117,17 @@
                 </div>
 
                 <div class="col-md-5">
-                    <div class="form-group">
+                    <div class="form-group" style="margin-left:8px;">
                         <h5>Jumlah Tagihan (Rp. ) <span class="text-danger">*</span></h5>
                         <div class="controls">
-                            <input type="text" name="amount[]" class="form-control" required="">
+                            <input type="text" name="amount[]" class="form-control" required="" style="width: 387px;">
                         </div>
 
                     </div>
                 </div>
 
                 <div class="col-md-2" style="padding-top: 22px;">
-                    <span class="btn btn-success addeventmore"><i class="fa fa-plus-circle"></i></span>
+                    <span class="btn btn-success addeventmore" style="margin-left:17px;"><i class="fa fa-plus-circle"></i></span>
                     <span class="btn btn-danger removeeventmore"><i class="fa fa-minus-circle"></i></span>
                 </div>
             </div>

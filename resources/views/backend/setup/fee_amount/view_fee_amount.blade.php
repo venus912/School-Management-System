@@ -29,19 +29,19 @@
                                         <tr>
                                             <th width="5%">No.</th>
                                             <th>Kategori Pembiayaan</th>
-                                            <th width="25%">Tindakan</th>
+                                            <th width="30%">Tindakan</th>
 
                                         </tr>
                                     </thead>
-                                    <tbody>
+                                    <tbody class="text-align-center">
                                         @foreach($allData as $key => $amount)
                                         <tr>
                                             <td>{{ $key+1 }}</td>
                                             <td>{{ $amount['fee_category']['name'] }}</td>
                                             <td>
                                                 <a href="{{ route('fee.amount.edit', $amount->fee_category_id) }}" class="btn btn-info">Ubah</a>
-                                                <a href="#" class="btn btn-danger" id="delete">Hapus</a>
-
+                                                <a href="{{ route('fee.amount.details', $amount->fee_category_id) }}" class="btn btn-primary">Rincian</a>
+                                                <a href="{{ route('fee.amount.delete', $amount->fee_category_id) }}" class="btn btn-danger" id="delete">Hapus</a>
                                             </td>
 
                                         </tr>

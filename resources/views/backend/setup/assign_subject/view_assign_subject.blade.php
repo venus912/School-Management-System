@@ -40,8 +40,8 @@
                                             <td>{{ $assign['student_class']['name'] }}</td>
                                             <td>
                                                 <a href="{{ route('assign.subject.edit', $assign->class_id) }}" class="btn btn-info">Ubah</a>
-                                                <a href="" class="btn btn-primary">Rincian</a>
-                                                <a href="" class="btn btn-danger" id="delete">Hapus</a>
+                                                <a href="{{ route('assign.subject.details', $assign->class_id) }}" class="btn btn-primary">Rincian</a>
+                                                <a href="{{ route('assign.subject.delete', $assign->class_id) }}" class="btn btn-danger" id="delete">Hapus</a>
                                             </td>
 
                                         </tr>
